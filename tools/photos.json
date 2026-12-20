@@ -1,0 +1,9 @@
+{
+ "04-one-photo-swipe": {"summit.jpg": "File:Matterhorn sunset 2016 (Unsplash).jpg"},
+ "05-cutouts": {"echeveria.jpg": "File:Potted Succulent (Unsplash).jpg", "haworthia.jpg": "File:Succulent office plants (Unsplash).jpg", "jade.jpg": "File:Olsztyn succulent (Unsplash).jpg"},
+ "06-photos-whole": {"latte.jpg": "File:Urban Silence (Unsplash).jpg", "pour.jpg": "File:Two (Unsplash).jpg", "cortado.jpg": "File:M5 espresso labs, Cincinnati, United States (Unsplash).jpg"},
+ "07-many-photos": {"car.jpg": "File:Sundaycar in Lisbon (Unsplash).jpg", "shopfront.jpg": "File:Lisbon street (Unsplash).jpg", "fountain.jpg": "File:Pigeons Water Fountain Lisbon (Unsplash).jpg", "stairs.jpg": "File:Lisbon alley staircase (Unsplash).jpg", "beach.jpg": "File:Lisbon beach featuring boat (Unsplash).jpg", "tram.jpg": "File:Tram in Lisbon (Unsplash).jpg"},
+ "08-no-copy": {"trail.jpg": "File:Abandoned headphones (Unsplash).jpg", "desk.jpg": "File:Headphones and smartphone (Unsplash).jpg", "listener.jpg": "File:Music Headphones (Unsplash).jpg"},
+ "09-single-post": {"fog.jpg": "File:Fog-shrouded mountain peak (Unsplash).jpg"},
+ "10-long-carousel": {"bike.jpg": "File:White bicycle (Unsplash).jpg", "gears.jpg": "File:Wheel and gears of bicycle (Unsplash).jpg", "street.jpg": "File:Red bicycle (Unsplash).jpg"}
+}

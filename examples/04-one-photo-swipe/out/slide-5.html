@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Unbounded"; src: url("../input/fonts/unbounded/Unbounded[wght].ttf"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Manrope"; src: url("../input/fonts/manrope/Manrope[wght].ttf"); font-weight: 100 900; font-display: block; }
+:root { --ink:#1B1F2A; --paper:#F2EDE4; --acc:#E8774A; --alt:#8FA3BF;
+        --hf:"Unbounded", sans-serif; --bf:"Manrope", sans-serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:1080px; height:1350px; overflow:hidden; }
+body { position:relative; background:var(--ink); color:var(--paper); font-family:var(--bf);
+       font-size:44px; line-height:1.28; }
+.a { position:absolute; }
+.ph { position:absolute; overflow:hidden; }
+.ph > img { position:absolute; display:block; max-width:none;
+            filter:brightness(1.03) contrast(1.05) saturate(.95); }
+.ph .shade { position:absolute; left:0; right:0; }
+.logo { position:absolute; width:120px; height:120px; left:48px; top:48px; }
+h1, h2 { font-family:var(--hf); font-weight:700; letter-spacing:-0.03em; line-height:.92; }
+.ln { display:block; white-space:nowrap; }
+.acc { color:var(--acc); }
+.alt { color:var(--alt); }
+p { font-weight:600; }
+.pin { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border-radius:50%;
+        background:var(--acc); border:6px solid var(--paper); }
+.vline { position:absolute; width:4px; margin-left:-2px; background:var(--acc); }
+.dash { position:absolute; width:4px; margin-left:-2px;
+         background:repeating-linear-gradient(var(--paper) 0 14px, transparent 14px 28px); }
+.hline { position:absolute; height:4px; margin-top:-2px; background:var(--acc); }
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><filter id="night"  color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues="0.1059 0.5608 0.9490"/><feFuncG type="table" tableValues="0.1216 0.6392 0.9294"/><feFuncB type="table" tableValues="0.1647 0.7490 0.8941"/></feComponentTransfer></filter></svg>
+<div class="ph" style="left:0;top:0;width:1080px;height:1350px">
+  <img src="../input/photos/summit.jpg" style="left:-346.5px; top:-43.5px; width:2160.0px; height:1440.0px; filter:url(#night) brightness(.62) contrast(1.1)" alt="">
+  <div class="shade" style="left:214px;width:220px;top:594px;height:220px;background:radial-gradient(circle, rgba(232,119,74,.6), rgba(232,119,74,0) 62%)"></div>
+  <div class="shade" style="top:640px;height:710px;background:linear-gradient(rgba(27,31,42,0), #1B1F2A 55%)"></div>
+</div>
+<div class="vline" style="left:324px;top:704px;height:108px"></div>
+<div class="pin" style="left:324px;top:704px"></div>
+<div class="a" style="left:64px;bottom:72px;width:952px">
+  <h1 style="font-size:108px;line-height:.98"><span class="ln">Summer</span> <span class="ln">bookings</span> <span class="ln">open 1 March</span></h1>
+  <p class="acc" style="margin-top:56px;font-size:56px;font-weight:700">ridgelinehuts.com</p>
+</div>
+<img class="logo" src="../input/logo.svg" alt="Ridgeline Huts">
+</body></html>

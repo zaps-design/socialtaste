@@ -1,0 +1,59 @@
+{
+ "brand": "Crumb Theory",
+ "assignment": "Instagram carousel announcing that Crumb Theory, a small sourdough bakery in Leeds, is now open on Sundays, 8am to 2pm, starting this weekend.",
+ "requirements": "No logo, photos or copy supplied. Only state the facts given: Sundays, 8am to 2pm, starting this weekend, Leeds, sourdough. No dates, prices, products or address invented.",
+ "size": "1080x1350",
+ "kit": {
+  "palette": [
+   "#F3EBDD",
+   "#2A1B12",
+   "#A9561F",
+   "#E6C994",
+   "#C8361E"
+  ],
+  "heading": {
+   "family": "STIX Two Text",
+   "file": "fonts/stixtwotext/STIXTwoText-Italic[wght].ttf"
+  },
+  "body": {
+   "family": "Covered By Your Grace",
+   "file": "fonts/coveredbyyourgrace/CoveredByYourGrace.ttf"
+  },
+  "logo": null
+ },
+ "photos": [],
+ "slides": [
+  [
+   "Crumb Theory · Leeds",
+   "Theorem",
+   "Sunday is better with sourdough."
+  ],
+  [
+   "Given",
+   "Crumb Theory is now open on Sundays.",
+   "8am – 2pm",
+   "Starting this weekend."
+  ],
+  [
+   "Lemma 1",
+   "Saturday’s loaf rarely survives to Sunday breakfast."
+  ],
+  [
+   "Fig. 1",
+   "The Sunday window.",
+   "8am",
+   "2pm"
+  ],
+  [
+   "Proof",
+   "Come at 8 for first pick.",
+   "Come at 1:59 and take your chances."
+  ],
+  [
+   "Therefore",
+   "See you Sunday.",
+   "Crumb Theory, Leeds",
+   "Sundays 8am – 2pm"
+  ]
+ ]
+}

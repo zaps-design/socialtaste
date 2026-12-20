@@ -1,0 +1,12 @@
+{
+  "name": "socialtaste",
+  "displayName": "SocialTaste",
+  "description": "Agent skill that designs scroll-stopping, on-brand Instagram and LinkedIn carousels as editable HTML, renders them to PNG and PDF, and checks copy, colours, logo and clipping before it hands anything over.",
+  "version": "1.0.0",
+  "author": {"name": "Zaps", "url": "https://zaps.design"},
+  "homepage": "https://github.com/turnip-agentic/socialtaste",
+  "repository": "https://github.com/turnip-agentic/socialtaste",
+  "license": "MIT",
+  "keywords": ["carousel", "instagram", "linkedin", "social-media", "design"],
+  "skills": "./skills/"
+}

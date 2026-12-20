@@ -1,0 +1,9 @@
+{"brand": "Fogline Run Club",
+ "assignment": "One Instagram post (single image, not a carousel): Saturday's hill run moves to 7am because of the fog forecast. Meet at the north car park.",
+ "requirements": "Single post. Use the supplied photo input/photos/fog.jpg. No logo supplied.",
+ "size": "1080x1350",
+ "kit": {"palette": ["#1B2130", "#EDF0F4", "#A9B3C7", "#D2693F"],
+         "heading": {"family": "Big Shoulders", "file": "fonts/bigshoulders/BigShoulders[opsz,wght].ttf"},
+         "body": {"family": "Space Grotesk", "file": "fonts/spacegrotesk/SpaceGrotesk[wght].ttf"}},
+ "photos": ["../input/photos/fog.jpg"],
+ "slides": [["Saturday hill run", "7am", "New start time. Blame the fog forecast.", "Meet at the north car park", "Fogline Run Club"]]}

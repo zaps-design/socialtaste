@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Fogline Run Club — Saturday hill run 7am</title>
+<style>
+@font-face { font-family: "Big Shoulders"; src: url("../work/fonts/bigshoulders/BigShoulders[opsz,wght].ttf"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Space Grotesk"; src: url("../work/fonts/spacegrotesk/SpaceGrotesk[wght].ttf"); font-weight: 300 700; font-display: block; }
+:root { --ink: #1B2130; --paper: #EDF0F4; --acc: #D2693F; --alt: #A9B3C7;
+        --hf: "Big Shoulders", sans-serif; --bf: "Space Grotesk", sans-serif; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { position: relative; background: var(--paper); color: var(--ink); font-family: var(--bf); }
+.a { position: absolute; }
+.ph { position: absolute; inset: 0; overflow: hidden; }
+.ph img { position: absolute; left: -655px; top: -88px; width: 2413px; height: 1500px;
+          display: block; filter: brightness(1.02) contrast(1.06) saturate(.92);
+          -webkit-mask-image: linear-gradient(to bottom, #000 928px, transparent 1073px);
+          mask-image: linear-gradient(to bottom, #000 928px, transparent 1073px); }
+.front img { clip-path: polygon(362.4px 852.0px, 403.9px 836.9px, 439.3px 819.0px, 471.1px 803.0px, 505.3px 789.6px, 514.9px 778.4px, 529.6px 764.5px, 549.0px 752.6px, 574.5px 743.5px, 598.7px 739.2px, 640.7px 738.6px, 675.7px 738.4px, 697.6px 735.2px, 712.7px 733.2px, 732.3px 731.4px, 750.8px 730.4px, 761.5px 726.1px, 766.7px 721.5px, 774.2px 716.1px, 781.8px 710.9px, 789.3px 705.9px, 795.6px 703.0px, 804.5px 699.7px, 812.5px 696.1px, 820.0px 692.4px, 825.5px 689.6px, 832.6px 685.8px, 840.2px 682.9px, 848.3px 680.8px, 854.1px 679.2px, 859.3px 673.5px, 865.0px 668.5px, 871.3px 664.4px, 876.4px 661.8px, 883.5px 659.2px, 891.3px 658.2px, 899.1px 657.5px, 904.7px 656.8px, 912.0px 655.6px, 919.1px 653.9px, 925.8px 650.9px, 930.9px 648.7px, 937.8px 646.5px, 944.9px 644.0px, 952.3px 644.3px, 957.9px 644.7px, 965.2px 644.9px, 972.4px 644.8px, 979.7px 644.8px, 985.1px 645.2px, 992.2px 647.2px, 999.0px 651.1px, 1005.5px 655.7px, 1010.2px 659.1px, 1016.4px 663.2px, 1022.2px 668.0px, 1027.7px 673.0px, 1031.6px 676.9px, 1036.8px 681.2px, 1042.3px 684.6px, 1047.8px 687.7px, 1051.6px 690.5px, 1057.2px 693.0px, 1069.0px 684.1px, 1082.2px 674.4px, 1092.6px 667.8px, 1106.4px 660.6px, 1120.0px 655.3px, 1133.3px 651.8px, 1142.9px 650.5px, 1158.5px 646.4px, 1177.1px 640.4px, 1199.9px 631.8px, 1219.8px 624.2px, 1246.3px 616.2px, 1262.6px 618.8px, 1276.8px 624.1px, 1285.8px 629.6px, 1296.5px 638.4px, 1307.9px 647.0px, 1325.7px 652.3px, 1343.2px 654.7px, 1366.4px 659.3px, 1381.1px 669.1px, 1394.2px 680.4px, 1407.2px 688.0px, 1426.5px 698.2px, 1447.9px 708.9px, 1470.3px 720.6px, 1486.7px 730.3px, 1507.5px 744.7px, 1527.7px 760.3px, 1546.9px 777.4px, 1560.7px 791.0px, 1577.9px 810.2px, 1591.9px 830.6px, 1613.4px 852.0px, 1627.2px 869.0px, 1654.6px 893.3px, 1688.7px 920.3px, 1726.7px 950.3px, 1754.6px 974.7px, 1780.9px 1000.7px, 1796.2px 1033.4px, 1799.5px 1064.6px, 1792.2px 1085.6px, 1775.9px 1111.3px, 1760.9px 1137.0px, 1755.9px 1166.4px, 1754.4px 1189.8px, 1758.2px 1224.6px, 1763.3px 1261.5px, 1767.3px 1299.6px, 1765.9px 1326.6px, 1757.2px 1359.5px, 1735.7px 1384.1px, 1711.9px 1406.7px, 1697.9px 1426.4px, 1679.6px 1453.3px, 1648.4px 1468.4px, 1609.9px 1475.0px, 1584.8px 1482.5px, 1597.5px 1543.0px, 1607.9px 1606.8px, 1590.9px 1641.2px, 1571.3px 1659.0px, 1544.3px 1681.9px, 1516.6px 1703.9px, 1487.9px 1725.0px, 1465.9px 1740.2px, 1435.8px 1759.6px, 1405.0px 1778.0px, 1373.4px 1795.3px, 1349.3px 1807.6px, 1316.6px 1823.1px, 1283.2px 1837.4px, 1249.2px 1850.6px, 1223.4px 1859.8px, 1188.5px 1870.9px, 1153.1px 1880.9px, 1117.2px 1889.6px, 1090.1px 1895.3px, 1053.6px 1901.9px, 1016.8px 1907.1px, 979.7px 1911.1px, 951.7px 1913.2px, 914.2px 1914.9px, 876.6px 1915.3px, 838.8px 1914.4px, 810.5px 1912.8px, 772.7px 1909.5px, 734.9px 1904.9px, 697.2px 1898.9px, 669.0px 1893.6px, 631.5px 1885.2px, 594.2px 1875.6px, 557.2px 1864.6px, 529.6px 1855.5px, 493.2px 1842.1px, 457.1px 1827.5px, 421.5px 1811.6px, 395.0px 1798.7px, 360.3px 1780.5px, 326.0px 1761.1px, 292.4px 1740.4px, 267.6px 1724.0px, 235.2px 1701.1px, 203.5px 1677.1px, 172.6px 1651.9px, 149.9px 1632.2px, 156.0px 1573.5px, 178.0px 1505.6px, 168.1px 1467.5px, 131.0px 1461.4px, 72.6px 1456.7px, 32.0px 1437.0px, 27.1px 1394.8px, 26.6px 1362.3px, 24.0px 1321.3px, 18.0px 1283.1px, 16.2px 1244.0px, 15.9px 1214.9px, 16.3px 1176.6px, 18.0px 1138.9px, 20.4px 1102.0px, 26.0px 1073.9px, 36.5px 1036.8px, 37.0px 1002.7px, 60.0px 973.0px, 110.2px 943.4px, 189.1px 907.3px, 288.4px 876.1px); }
+.label { left: 64px; top: 64px; font-weight: 600; font-size: 46px; letter-spacing: -0.01em; line-height: 1; }
+.num { left: 44px; top: 148px; font-family: var(--hf); font-weight: 900;
+        font-size: 560px; line-height: .8; letter-spacing: -0.02em; color: #1B2130; }
+.foot { left: 64px; right: 64px; bottom: 62px; }
+.why { font-size: 40px; font-weight: 500; line-height: 1.2; margin-bottom: 18px; }
+.meet { font-family: var(--hf); font-weight: 900; font-size: 118px; line-height: .86;
+         letter-spacing: -0.01em; text-wrap: balance; }
+.club { margin-top: 36px; font-size: 34px; font-weight: 700; letter-spacing: .02em; display: flex; align-items: center; gap: 18px; }
+.club::before { content: ""; width: 72px; height: 10px; background: var(--acc); }
+</style></head>
+<body>
+  <div class="ph back"><img src="../input/photos/fog.jpg" alt=""></div>
+  <div class="a label">Saturday hill run</div>
+  <div class="a num">7am</div>
+  <div class="ph front"><img src="../input/photos/fog.jpg" alt=""></div>
+  <div class="a foot">
+    <p class="why">New start time. Blame the fog forecast.</p>
+    <h1 class="meet">Meet at the north car park</h1>
+    <p class="club">Fogline Run Club</p>
+  </div>
+</body></html>

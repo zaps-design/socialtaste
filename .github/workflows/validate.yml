@@ -1,0 +1,30 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Manifests are valid JSON
+        run: for f in .claude-plugin/*.json .codex-plugin/*.json .cursor-plugin/*.json .antigravity-plugin/*.json .agents/plugins/*.json gemini-extension.json package.json; do python -m json.tool "$f" > /dev/null && echo "ok $f"; done
+      - name: SKILL.md frontmatter
+        run: |
+          head -1 skills/socialtaste/SKILL.md | grep -qx -- '---'
+          grep -q '^name: socialtaste$' skills/socialtaste/SKILL.md
+          grep -q '^description: ' skills/socialtaste/SKILL.md
+      - name: Scripts compile
+        run: python -m py_compile skills/socialtaste/scripts/*.py && node --check bin/socialtaste.js
+      - name: Installer round trip
+        run: |
+          mkdir /tmp/p && cd /tmp/p
+          node $GITHUB_WORKSPACE/bin/socialtaste.js init --ai claude,codex,cursor,gemini,agents
+          test -f .claude/skills/socialtaste/SKILL.md && test -f .agents/skills/socialtaste/scripts/check.py
+      - name: Examples still pass the checker
+        run: |
+          pip install -r skills/socialtaste/requirements.txt
+          python -m playwright install --with-deps chromium
+          for b in examples/kits/*; do python skills/socialtaste/scripts/check.py "$b/input/brief.json" "$b/out" | tail -1; done

@@ -1,0 +1,15 @@
+{
+  "name": "socialtaste",
+  "version": "1.0.0",
+  "description": "Agent skill that designs scroll-stopping, on-brand Instagram and LinkedIn carousels as editable HTML, renders PNG and PDF, and checks copy, colours, logo and clipping.",
+  "type": "module",
+  "bin": { "socialtaste": "bin/socialtaste.js" },
+  "files": ["bin/", "skills/", "LICENSE", "README.md"],
+  "keywords": ["agent-skill", "claude-code", "codex", "cursor", "gemini-cli", "carousel", "instagram", "linkedin", "social-media", "design"],
+  "homepage": "https://github.com/turnip-agentic/socialtaste",
+  "repository": { "type": "git", "url": "git+https://github.com/turnip-agentic/socialtaste.git" },
+  "license": "MIT",
+  "author": "Zaps (https://zaps.design)",
+  "engines": { "node": ">=18" },
+  "private": true
+}

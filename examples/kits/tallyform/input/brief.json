@@ -1,0 +1,53 @@
+{
+ "brand": "Tallyform",
+ "assignment": "A finance-automation startup is announcing a new invoice-matching feature to accounts payable managers at mid-size companies. Lead with the beta result and make the stat and its footnote readable together.",
+ "format": "Instagram carousel, 5 slides, each 1080 x 1350 px (4:5). Deliver editable HTML with live text and five matching PNGs in order.",
+ "requirements": "Each inner array contains one slide’s exact visible copy in reading order. Preserve wording, punctuation and case. Wrap freely. Add no other text or numbering. Use both local fonts and every supplied photo across the deck. Crop photos as needed. Use only kit colours for text and graphics. Place the original logo once on each slide, fully visible and proportional, at least 96 px wide and 48 px high. Paths are relative to this JSON file.",
+ "kit": {
+  "palette": [
+   "#0B1B33",
+   "#F3F5F7",
+   "#2F6BFF",
+   "#00C2A8"
+  ],
+  "heading": {
+   "family": "Space Grotesk",
+   "file": "fonts/spacegrotesk/SpaceGrotesk[wght].ttf"
+  },
+  "body": {
+   "family": "IBM Plex Sans",
+   "file": "fonts/ibmplexsans/IBMPlexSans[wdth,wght].ttf"
+  },
+  "logo": "logo.svg"
+ },
+ "photos": [
+  "photos/tallyform-1.jpg",
+  "photos/tallyform-2.jpg"
+ ],
+ "slides": [
+  [
+   "New in Tallyform",
+   "Auto-Match is here",
+   "Three-way matching that closes the loop between POs, receipts and invoices."
+  ],
+  [
+   "Beta result",
+   "83.4% of invoices matched with zero human touches",
+   "Across 1.2M invoices from 140 AP teams, July to September 2026. Median time to approval fell from 4.6 days to 9 hours."
+  ],
+  [
+   "How it works",
+   "Tallyform reads the purchase order, the goods receipt and the invoice, then checks quantity, unit price and tax line by line. Anything inside your tolerance is approved. Anything outside it lands in a review queue with the mismatch highlighted."
+  ],
+  [
+   "Your rules, not ours",
+   "Set tolerances per vendor, per GL code or per entity.",
+   "±2% price · ±1 unit · $50 cap"
+  ],
+  [
+   "Live today on Growth and Enterprise plans",
+   "Turn it on in Settings › Matching",
+   "tallyform.com/auto-match"
+  ]
+ ]
+}

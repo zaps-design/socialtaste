@@ -1,0 +1,51 @@
+{
+ "brand": "Hollow Oak Animal Rescue",
+ "assignment": "A small volunteer-run dog rescue is asking followers to fund heating for its kennel block this winter. Emotional but never guilt-tripping. The long story slide has to stay comfortable to read on a phone.",
+ "format": "Instagram carousel, 5 slides, each 1080 x 1350 px (4:5). Deliver editable HTML with live text and five matching PNGs in order.",
+ "requirements": "Each inner array contains one slide’s exact visible copy in reading order. Preserve wording, punctuation and case. Wrap freely. Add no other text or numbering. Use both local fonts and every supplied photo across the deck. Crop photos as needed. Use only kit colours for text and graphics. Place the original logo once on each slide, fully visible and proportional, at least 96 px wide and 48 px high. Paths are relative to this JSON file.",
+ "kit": {
+  "palette": [
+   "#2B2320",
+   "#F6EFE6",
+   "#C8553D",
+   "#8C9A7B",
+   "#E9B44C"
+  ],
+  "heading": {
+   "family": "Lora",
+   "file": "fonts/lora/Lora[wght].ttf"
+  },
+  "body": {
+   "family": "Nunito Sans",
+   "file": "fonts/nunitosans/NunitoSans[YTLC,opsz,wdth,wght].ttf"
+  },
+  "logo": "logo.svg"
+ },
+ "photos": [
+  "photos/hollow-oak-1.jpg",
+  "photos/hollow-oak-2.jpg"
+ ],
+ "slides": [
+  [
+   "Pepper waited 41 nights for a warm bed",
+   "Hollow Oak Animal Rescue · Winter Appeal"
+  ],
+  [
+   "She came to us in November.",
+   "Pepper was found tied to a fence post behind a closed petrol station, two days before the first frost. She was thin, she flinched at every car door, and she would not eat unless someone sat beside her bowl. Our volunteers took turns sitting with her through the night. By week three she was taking food from a hand. By week five she was asleep on the office sofa, snoring. Every dog we take in deserves those quiet weeks, and right now our kennels are too cold to give them."
+  ],
+  [
+   "Our kennel block drops to 3°C overnight.",
+   "The old heaters failed in October. Until they are replaced, dogs sleep in crates in the office and we can take in four at a time instead of eighteen."
+  ],
+  [
+   "£25 heats one kennel for a week",
+   "£90 buys a winter coat and bedding for a senior dog",
+   "£400 replaces one heater for good"
+  ],
+  [
+   "Our goal: £12,000 by 31 January",
+   "Give through the link in our bio. Every pound raised goes to the kennels."
+  ]
+ ]
+}

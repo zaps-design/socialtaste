@@ -1,0 +1,50 @@
+{
+ "brand": "Shipwright",
+ "assignment": "LinkedIn carousel for Shipwright, a CI service for small engineering teams, sharing the headline numbers from its State of CI 2026 report. Audience: engineering managers and staff engineers.",
+ "requirements": "Square 1:1 for the LinkedIn feed. Logo on every slide, at least 96 px.",
+ "size": "1080x1080",
+ "kit": {
+  "palette": [
+   "#0E1116",
+   "#F4F1EA",
+   "#FF5A1F",
+   "#2F6BFF"
+  ],
+  "heading": {
+   "family": "Space Grotesk",
+   "file": "../input/fonts/spacegrotesk/SpaceGrotesk[wght].ttf"
+  },
+  "body": {
+   "family": "JetBrains Mono",
+   "file": "../input/fonts/jetbrainsmono/JetBrainsMono[wght].ttf"
+  },
+  "logo": "../input/logo.svg"
+ },
+ "photos": [],
+ "slides": [
+  [
+   "Your CI is slower than you think",
+   "We timed 4,812 pipelines in 2026."
+  ],
+  [
+   "14 min 06 s",
+   "Median pipeline, push to green"
+  ],
+  [
+   "38%",
+   "of that is waiting for a runner, not running"
+  ],
+  [
+   "6 min saved",
+   "Average win from a warm dependency cache"
+  ],
+  [
+   "2.7x faster",
+   "Teams that split their test suite"
+  ],
+  [
+   "Read the full report",
+   "shipwright.dev/ci-2026"
+  ]
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "brand": "Sixpence",
+ "assignment": "A personal-finance newsletter is turning a popular issue into a tips carousel for people in their first job. Friendly and plain-spoken, no jargon. Only one photo is available, so most slides carry type alone.",
+ "format": "Instagram carousel, 5 slides, each 1080 x 1350 px (4:5). Deliver editable HTML with live text and five matching PNGs in order.",
+ "requirements": "Each inner array contains one slide’s exact visible copy in reading order. Preserve wording, punctuation and case. Wrap freely. Add no other text or numbering. Use both local fonts and every supplied photo across the deck. Crop photos as needed. Use only kit colours for text and graphics. Place the original logo once on each slide, fully visible and proportional, at least 96 px wide and 48 px high. Paths are relative to this JSON file.",
+ "kit": {
+  "palette": [
+   "#14342B",
+   "#F4F1E8",
+   "#F25C3B"
+  ],
+  "heading": {
+   "family": "DM Serif Display",
+   "file": "fonts/dmserifdisplay/DMSerifDisplay-Regular.ttf"
+  },
+  "body": {
+   "family": "Manrope",
+   "file": "fonts/manrope/Manrope[wght].ttf"
+  },
+  "logo": "logo.svg"
+ },
+ "photos": [
+  "photos/sixpence-1.jpg"
+ ],
+ "slides": [
+  [
+   "5 money habits worth starting in your first job",
+   "Sixpence"
+  ],
+  [
+   "1. Pay yourself on payday",
+   "Set up an automatic transfer for the day your salary lands. Even 5% counts. What you never see, you never miss."
+  ],
+  [
+   "2. Build a three-month cushion",
+   "Before you invest anything, keep three months of essential costs in an easy-access savings account."
+  ],
+  [
+   "3. Take the free money",
+   "If your employer matches pension contributions, put in at least enough to get the full match.",
+   "4. Audit your subscriptions",
+   "List every one. Cancel anything you haven’t opened in 30 days."
+  ],
+  [
+   "5. Check your credit report once a year",
+   "It’s free, and it’s how you spot mistakes before a lender does.",
+   "One tip like this every Sunday: sixpence.money"
+  ]
+ ]
+}

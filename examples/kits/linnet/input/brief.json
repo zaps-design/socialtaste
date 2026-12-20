@@ -1,0 +1,52 @@
+{
+ "brand": "Linnet",
+ "assignment": "A small skincare brand is launching a fragrance-free barrier cream. Calm, minimal and premium. Ingredient percentages must stay exactly as written.",
+ "format": "Instagram carousel, 5 slides, each 1080 x 1350 px (4:5). Deliver editable HTML with live text and five matching PNGs in order.",
+ "requirements": "Each inner array contains one slide’s exact visible copy in reading order. Preserve wording, punctuation and case. Wrap freely. Add no other text or numbering. Use both local fonts and every supplied photo across the deck. Crop photos as needed. Use only kit colours for text and graphics. Place the original logo once on each slide, fully visible and proportional, at least 96 px wide and 48 px high. Paths are relative to this JSON file.",
+ "kit": {
+  "palette": [
+   "#F7E1E3",
+   "#E6EEF2",
+   "#CFDCCB",
+   "#B9A6C9",
+   "#6F5D72"
+  ],
+  "heading": {
+   "family": "Cormorant Garamond",
+   "file": "fonts/cormorantgaramond/CormorantGaramond[wght].ttf"
+  },
+  "body": {
+   "family": "Jost",
+   "file": "fonts/jost/Jost[wght].ttf"
+  },
+  "logo": "logo.svg"
+ },
+ "photos": [
+  "photos/linnet-1.jpg",
+  "photos/linnet-2.jpg"
+ ],
+ "slides": [
+  [
+   "Meet Cloud Balm",
+   "by linnet"
+  ],
+  [
+   "For skin that’s had enough.",
+   "Fragrance-free. Rich, but never greasy."
+  ],
+  [
+   "What’s inside",
+   "5% ceramide complex",
+   "2% colloidal oat",
+   "Squalane from olives"
+  ],
+  [
+   "How to use",
+   "Warm a pea-sized amount between your fingertips. Press, don’t rub, onto damp skin, morning and night."
+  ],
+  [
+   "50 ml · €34",
+   "Available 3 March at linnetskin.com"
+  ]
+ ]
+}

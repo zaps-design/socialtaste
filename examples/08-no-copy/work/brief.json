@@ -1,0 +1,55 @@
+{
+ "brand": "Hush One",
+ "assignment": "Instagram launch carousel for Hush One, the brand's first over-ear noise-cancelling headphones. 40-hour battery, folds flat, ships 15 January, €249. Copy written by designer: short and confident.",
+ "requirements": "",
+ "size": "1080x1350",
+ "kit": {
+  "palette": [
+   "#101010",
+   "#F5F5F0",
+   "#C9F24B",
+   "#6E6E6E"
+  ],
+  "heading": {
+   "family": "Bricolage Grotesque",
+   "file": "../input/fonts/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf"
+  },
+  "body": {
+   "family": "IBM Plex Sans",
+   "file": "../input/fonts/ibmplexsans/IBMPlexSans[wdth,wght].ttf"
+  },
+  "logo": "../input/logo.svg"
+ },
+ "photos": [
+  "../input/photos/listener.jpg",
+  "../input/photos/desk.jpg",
+  "../input/photos/trail.jpg"
+ ],
+ "slides": [
+  [
+   "Turn the world down.",
+   "Hush One. Over-ear noise cancelling."
+  ],
+  [
+   "Meet Hush One.",
+   "Our first over-ear headphones. Built to make everything else go quiet."
+  ],
+  [
+   "40 hours",
+   "Paris to Tokyo and back, with charge to spare."
+  ],
+  [
+   "Folds flat.",
+   "Slides into your bag, right next to the laptop."
+  ],
+  [
+   "Start the year quieter.",
+   "Ships 15 January."
+  ],
+  [
+   "€249",
+   "Hush One. 40 hours. Folds flat.",
+   "Link in bio."
+  ]
+ ]
+}

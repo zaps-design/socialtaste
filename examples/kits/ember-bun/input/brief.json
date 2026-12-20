@@ -1,0 +1,53 @@
+{
+ "brand": "Ember & Bun",
+ "assignment": "A neighbourhood burger and grill spot is pushing a weekday dinner special for January. Dish names, prices and the time window must read at a glance over busy food photos.",
+ "format": "Instagram carousel, 5 slides, each 1080 x 1350 px (4:5). Deliver editable HTML with live text and five matching PNGs in order.",
+ "requirements": "Each inner array contains one slide’s exact visible copy in reading order. Preserve wording, punctuation and case. Wrap freely. Add no other text or numbering. Use both local fonts and every supplied photo across the deck. Crop photos as needed. Use only kit colours for text and graphics. Place the original logo once on each slide, fully visible and proportional, at least 96 px wide and 48 px high. Paths are relative to this JSON file.",
+ "kit": {
+  "palette": [
+   "#1E1A17",
+   "#D7262E",
+   "#E0531F",
+   "#F2C14E",
+   "#FFF4E0"
+  ],
+  "heading": {
+   "family": "Abril Fatface",
+   "file": "fonts/abrilfatface/AbrilFatface-Regular.ttf"
+  },
+  "body": {
+   "family": "Karla",
+   "file": "fonts/karla/Karla[wght].ttf"
+  },
+  "logo": "logo.svg"
+ },
+ "photos": [
+  "photos/ember-bun-1.jpg",
+  "photos/ember-bun-2.jpg"
+ ],
+ "slides": [
+  [
+   "Fire Week",
+   "Mon to Thu · 5 to 10 pm",
+   "Ember & Bun"
+  ],
+  [
+   "The Double Ember",
+   "Two smashed patties, charred onion jam, smoked cheddar, pickles, brioche.",
+   "$16"
+  ],
+  [
+   "Charcoal Thighs",
+   "Half a kilo of chicken thighs off the grill, lime salt, green chilli sauce.",
+   "$19"
+  ],
+  [
+   "Add fries and a house soda for $5",
+   "Soda refills are on us."
+  ],
+  [
+   "Walk-ins only. Kitchen closes at 9:30.",
+   "412 Calder Street"
+  ]
+ ]
+}

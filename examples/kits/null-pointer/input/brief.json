@@ -1,0 +1,55 @@
+{
+ "brand": "Null Pointer Social",
+ "assignment": "A monthly developer meetup in Lisbon is announcing its January edition with three lightning talks. Loud and nerdy, but the date, venue and RSVP rule must be impossible to miss.",
+ "format": "Instagram carousel, 5 slides, each 1080 x 1350 px (4:5). Deliver editable HTML with live text and five matching PNGs in order.",
+ "requirements": "Each inner array contains one slide’s exact visible copy in reading order. Preserve wording, punctuation and case. Wrap freely. Add no other text or numbering. Use both local fonts and every supplied photo across the deck. Crop photos as needed. Use only kit colours for text and graphics. Place the original logo once on each slide, fully visible and proportional, at least 96 px wide and 48 px high. Paths are relative to this JSON file.",
+ "kit": {
+  "palette": [
+   "#FF2D8A",
+   "#D4FF00",
+   "#1A1AFF",
+   "#FF7A00",
+   "#0D0D0D"
+  ],
+  "heading": {
+   "family": "Unbounded",
+   "file": "fonts/unbounded/Unbounded[wght].ttf"
+  },
+  "body": {
+   "family": "JetBrains Mono",
+   "file": "fonts/jetbrainsmono/JetBrainsMono[wght].ttf"
+  },
+  "logo": "logo.svg"
+ },
+ "photos": [
+  "photos/null-pointer-1.jpg",
+  "photos/null-pointer-2.jpg"
+ ],
+ "slides": [
+  [
+   "NULL POINTER SOCIAL #27",
+   "Thu 21 Jan · 18:30",
+   "Doca 9 Warehouse, Marvila"
+  ],
+  [
+   "Lightning round",
+   "3 talks × 10 minutes",
+   "Hard stop when the timer hits zero."
+  ],
+  [
+   "On stage",
+   "Inês Couto: We deleted our ORM and nothing broke",
+   "Rafael Mendes: Rust on a $4 microcontroller",
+   "Joana Prates: Two years of on-call and what it did to my sleep"
+  ],
+  [
+   "Free pizza. Free Wi-Fi. Bring a laptop.",
+   "Stay after for hack tables and the annual git blame awards."
+  ],
+  [
+   "RSVP or you’re not on the door list",
+   "Capacity: 120",
+   "nullpointer.social/27"
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "socialtaste",
+  "displayName": "SocialTaste",
+  "version": "1.0.0",
+  "description": "On-brand Instagram and LinkedIn carousels from one sentence or a full brand kit",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Make an Instagram carousel announcing our Sunday opening hours",
+    "Turn this blog post into a LinkedIn carousel with our brand colours"
+  ],
+  "category": "Design",
+  "keywords": ["carousel", "instagram", "linkedin", "social-media", "design"],
+  "author": {"name": "Zaps", "url": "https://zaps.design"},
+  "homepage": "https://github.com/turnip-agentic/socialtaste",
+  "repository": "https://github.com/turnip-agentic/socialtaste",
+  "license": "MIT"
+}

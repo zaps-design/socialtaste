@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Unbounded"; src: url("../input/fonts/unbounded/Unbounded[wght].ttf"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Manrope"; src: url("../input/fonts/manrope/Manrope[wght].ttf"); font-weight: 100 900; font-display: block; }
+:root { --ink:#1B1F2A; --paper:#F2EDE4; --acc:#E8774A; --alt:#8FA3BF;
+        --hf:"Unbounded", sans-serif; --bf:"Manrope", sans-serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:1080px; height:1350px; overflow:hidden; }
+body { position:relative; background:var(--ink); color:var(--paper); font-family:var(--bf);
+       font-size:44px; line-height:1.28; }
+.a { position:absolute; }
+.ph { position:absolute; overflow:hidden; }
+.ph > img { position:absolute; display:block; max-width:none;
+            filter:brightness(1.03) contrast(1.05) saturate(.95); }
+.ph .shade { position:absolute; left:0; right:0; }
+.logo { position:absolute; width:120px; height:120px; left:48px; top:48px; }
+h1, h2 { font-family:var(--hf); font-weight:700; letter-spacing:-0.03em; line-height:.92; }
+.ln { display:block; white-space:nowrap; }
+.acc { color:var(--acc); }
+.alt { color:var(--alt); }
+p { font-weight:600; }
+.pin { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border-radius:50%;
+        background:var(--acc); border:6px solid var(--paper); }
+.vline { position:absolute; width:4px; margin-left:-2px; background:var(--acc); }
+.dash { position:absolute; width:4px; margin-left:-2px;
+         background:repeating-linear-gradient(var(--paper) 0 14px, transparent 14px 28px); }
+.hline { position:absolute; height:4px; margin-top:-2px; background:var(--acc); }
+</style></head><body>
+
+<div class="hline" style="left:0;width:480px;top:640px"></div>
+<div class="ph" style="left:480px;top:560px;width:540px;height:675px;outline:10px solid #F2EDE4">
+  <img src="../input/photos/summit.jpg" style="left:-617.8px; top:-345.0px; width:2400.0px; height:1600.0px" alt="">
+  <div class="shade" style="left:265.0px;width:10px;top:0;height:675px;background:#F2EDE4"></div>
+  <div class="shade" style="top:278px;height:10px;background:#F2EDE4"></div>
+</div>
+<h1 class="a" style="left:60px;top:220px;width:960px;font-size:128px;line-height:.98"><span class="ln">12 bunks.</span> <span class="ln">One stove.</span></h1>
+<div class="a" style="left:64px;top:700px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:120px;top:700px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:176px;top:700px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:232px;top:700px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:288px;top:700px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:344px;top:700px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:64px;top:752px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:120px;top:752px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:176px;top:752px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:232px;top:752px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:288px;top:752px;width:46px;height:34px;border:4px solid #F2EDE4"></div><div class="a" style="left:344px;top:752px;width:46px;height:34px;border:4px solid #F2EDE4"></div>
+<div class="a" style="left:406px;top:700px;width:44px;height:86px;background:#E8774A"></div>
+<p class="a" style="left:64px;bottom:115px;width:370px;font-size:52px;line-height:1.2">Bring a sleeping-bag liner.</p>
+<img class="logo" src="../input/logo.svg" alt="Ridgeline Huts">
+</body></html>

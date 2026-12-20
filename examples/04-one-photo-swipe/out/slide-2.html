@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Unbounded"; src: url("../input/fonts/unbounded/Unbounded[wght].ttf"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Manrope"; src: url("../input/fonts/manrope/Manrope[wght].ttf"); font-weight: 100 900; font-display: block; }
+:root { --ink:#1B1F2A; --paper:#F2EDE4; --acc:#E8774A; --alt:#8FA3BF;
+        --hf:"Unbounded", sans-serif; --bf:"Manrope", sans-serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:1080px; height:1350px; overflow:hidden; }
+body { position:relative; background:var(--ink); color:var(--paper); font-family:var(--bf);
+       font-size:44px; line-height:1.28; }
+.a { position:absolute; }
+.ph { position:absolute; overflow:hidden; }
+.ph > img { position:absolute; display:block; max-width:none;
+            filter:brightness(1.03) contrast(1.05) saturate(.95); }
+.ph .shade { position:absolute; left:0; right:0; }
+.logo { position:absolute; width:120px; height:120px; left:48px; top:48px; }
+h1, h2 { font-family:var(--hf); font-weight:700; letter-spacing:-0.03em; line-height:.92; }
+.ln { display:block; white-space:nowrap; }
+.acc { color:var(--acc); }
+.alt { color:var(--alt); }
+p { font-weight:600; }
+.pin { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border-radius:50%;
+        background:var(--acc); border:6px solid var(--paper); }
+.vline { position:absolute; width:4px; margin-left:-2px; background:var(--acc); }
+.dash { position:absolute; width:4px; margin-left:-2px;
+         background:repeating-linear-gradient(var(--paper) 0 14px, transparent 14px 28px); }
+.hline { position:absolute; height:4px; margin-top:-2px; background:var(--acc); }
+</style></head><body>
+
+<div class="ph" style="left:0;top:0;width:1080px;height:1350px">
+  <img src="../input/photos/summit.jpg" style="left:-666.7px; top:-314.5px; width:2760.0px; height:1840.0px" alt="">
+  <div class="shade" style="top:540px;height:810px;background:linear-gradient(rgba(27,31,42,0), #1B1F2A 18%, #1B1F2A 52%, rgba(27,31,42,0) 100%)"></div>
+</div>
+<div class="hline" style="left:190px;width:890px;top:640px"></div>
+<div class="dash" style="left:190px;top:680px;height:670px"></div>
+<div class="pin" style="left:190px;top:640px"></div>
+<div class="a" style="left:240px;top:692px;width:780px">
+  <h1 style="font-size:156px;line-height:.9;white-space:nowrap">3,260 m</h1>
+  <p style="margin-top:44px;font-size:52px;line-height:1.2;width:600px;text-wrap:balance">Four hours from the valley floor.</p>
+</div>
+<img class="logo" src="../input/logo.svg" alt="Ridgeline Huts">
+</body></html>
