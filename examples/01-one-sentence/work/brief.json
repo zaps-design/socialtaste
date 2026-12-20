@@ -13,11 +13,11 @@
   ],
   "heading": {
    "family": "STIX Two Text",
-   "file": "fonts/stixtwotext/STIXTwoText-Italic[wght].ttf"
+   "file": "../out/fonts/stixtwotext/STIXTwoText-Italic[wght].ttf"
   },
   "body": {
    "family": "Covered By Your Grace",
-   "file": "fonts/coveredbyyourgrace/CoveredByYourGrace.ttf"
+   "file": "../out/fonts/coveredbyyourgrace/CoveredByYourGrace.ttf"
   },
   "logo": null
  },

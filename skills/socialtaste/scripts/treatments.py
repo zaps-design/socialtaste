@@ -13,7 +13,10 @@ or a photo <img>.
 import math, random
 
 LUM = "0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"
-def rgb(h): return [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+def rgb(h):
+    h = h.lstrip("#")
+    h = "".join(c * 2 for c in h) if len(h) == 3 else h
+    return [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
 def _tab(cols, kind):
     ch = list(zip(*[rgb(c) for c in cols]))
     return "".join(f'<feFunc{c} type="{kind}" tableValues="{" ".join(f"{v:.4f}" for v in ch[i])}"/>' for i, c in enumerate("RGB"))

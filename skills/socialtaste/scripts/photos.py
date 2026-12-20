@@ -52,9 +52,11 @@ def query(q, limit, seen):
              "iiprop": "url|size|extmetadata", "iiurlwidth": 400})
     hits = []
     for p in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+        if "imageinfo" not in p:
+            continue
         ii = p["imageinfo"][0]
         lic = free(ii.get("extmetadata", {}))
-        if lic and ii["width"] >= 1600 and p["title"] not in seen:
+        if lic and ii.get("thumburl") and ii["width"] >= 1600 and p["title"] not in seen:
             seen.add(p["title"])
             hits.append((p["title"], ii, lic))
         if len(hits) >= limit:
@@ -103,7 +105,7 @@ def get(a):
     if "imageinfo" not in p:
         raise SystemExit(f"not found on Commons: {title}")
     ii = p["imageinfo"][0]
-    md = ii["extmetadata"]
+    md = ii.get("extmetadata", {})
     lic = free(md)
     if not lic:
         raise SystemExit(f"{title} is not CC0 / public domain ({md.get('LicenseShortName', {}).get('value')})")
@@ -111,7 +113,8 @@ def get(a):
     im.thumbnail((2400, 2400), Image.LANCZOS)
     d = Path(a.dir)
     d.mkdir(parents=True, exist_ok=True)
-    name = a.name or title[5:].rsplit(".", 1)[0].replace(" ", "-").replace("(", "").replace(")", "").lower()[:60] + ".jpg"
+    name = a.name if a.name and a.name.lower().endswith((".jpg", ".jpeg")) else (a.name + ".jpg" if a.name else None)
+    name = name or title[5:].rsplit(".", 1)[0].replace(" ", "-").replace("(", "").replace(")", "").lower()[:60] + ".jpg"
     im.save(d / name, quality=88)
     page = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))
     src = d / "SOURCES.md"

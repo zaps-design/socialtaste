@@ -23,8 +23,22 @@ jobs:
           mkdir /tmp/p && cd /tmp/p
           node $GITHUB_WORKSPACE/bin/socialtaste.js init --ai claude,codex,cursor,gemini,agents
           test -f .claude/skills/socialtaste/SKILL.md && test -f .agents/skills/socialtaste/scripts/check.py
+      - name: Files named in example briefs exist
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          bad = []
+          for b in sorted(pathlib.Path("examples").glob("*/work/brief.json")) + sorted(pathlib.Path("examples/kits").glob("*/input/brief.json")):
+              d = json.loads(b.read_text())
+              kit = d.get("kit") or {}
+              refs = [kit[k]["file"] for k in ("heading", "body") if k in kit] + ([kit["logo"]] if kit.get("logo") else []) + d.get("photos", [])
+              bad += [f"{b}: {r}" for r in refs if not (b.parent / r).exists()]
+          print("\n".join(bad) or "all referenced files exist")
+          sys.exit(1 if bad else 0)
+          PY
       - name: Examples still pass the checker
         run: |
+          set -o pipefail
           pip install -r skills/socialtaste/requirements.txt
           python -m playwright install --with-deps chromium
           for b in examples/kits/*; do python skills/socialtaste/scripts/check.py "$b/input/brief.json" "$b/out" | tail -1; done

@@ -20,7 +20,7 @@
 
 <p align="center">
   <img src="assets/readme/00-launch.jpg" width="920" alt="SocialTaste launch carousel">
-  <br><sub>This carousel was made by SocialTaste from a one-paragraph request. <a href="examples/00-launch">Source</a></sub>
+  <br><sub>SocialTaste made this carousel from a short request with its logo, colours and copy. <a href="examples/00-launch">Source</a></sub>
 </p>
 
 SocialTaste is an agent skill. Give your agent a sentence, a brand kit or a folder of photos, and it
@@ -141,7 +141,7 @@ A time ruler, one tick per minute, that each statistic cuts, hatches or splits. 
 
 <img src="assets/readme/04-one-photo-swipe.jpg" alt="Ridgeline Huts">
 
-One photo, from sunset to lights-out, with a pin marking the hut on every slide. [Folder](examples/04-one-photo-swipe)
+One photo, from sunset to lights-out, with a pin marking the hut. [Folder](examples/04-one-photo-swipe)
 
 ### Prickle & Pot
 
@@ -157,7 +157,7 @@ Each plant cut out, potted in the logo's pot, with the answer written on a plant
 
 <img src="assets/readme/06-photos-whole.jpg" alt="Third Pour">
 
-Each photo smaller than the last while the type grows, a morning winding down to closing time. [Folder](examples/06-photos-whole)
+Photos shrink as the type grows, from a full-width opener to a small reprise of it at closing time. [Folder](examples/06-photos-whole)
 
 ### Saudade Walks
 
@@ -179,7 +179,7 @@ A sound wave that gets quieter with every swipe until it is a flat line under th
 
 > One Instagram post, not a carousel: Saturday's hill run moves to 7am because of the fog forecast. Meet at the north car park. Use this photo.
 
-<p><img src="examples/09-single-post/out/slide-1.png" width="360" alt="Fogline Run Club"></p>
+<p><img src="assets/readme/09-single-post.jpg" width="400" alt="Fogline Run Club"></p>
 
 The summit cut out of the photo and placed in front of the time. [Folder](examples/09-single-post)
 
@@ -194,7 +194,7 @@ Round close-ups of each part, linked by a chain that crosses every slide edge. [
 ### Full brand kits
 
 Six briefs with a logo, palette, two fonts, photos and exact copy, used in the evaluation below.
-Each folder has the `brief.json` and its files.
+Each folder has the `brief.json` and its files. These decks predate `caption.md`.
 
 <img src="assets/readme/tallyform.jpg" alt="Tallyform">
 <img src="assets/readme/null-pointer.jpg" alt="Null Pointer Social">
@@ -217,10 +217,12 @@ Six full-kit briefs, each skill run once with the same model and settings. A jud
 two decks side by side at phone size without knowing which skill made which, in both orders; a vote
 counts only when it picks the same deck both times.
 
-| Comparison | GPT (gpt-6.3-astra) | Gemini |
-|---|---|---|
-| vs [Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill) | 6 of 6 | pending |
-| vs the previous, rule-based version | 5 of 6, 1 tie | pending |
+| SocialTaste wins | GPT (gpt-6.3-astra) | Gemini (Neon) | Both judges |
+|---|---|---|---|
+| vs [Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill) | 6 of 6 | 6 of 6 | 6 of 6 |
+| vs the previous, rule-based version | 5 of 6, 1 tie | 3 of 6 | 3 of 6, none lost |
+
+The full-kit decks above are shown exactly as judged.
 
 <details>
 <summary>Brief format</summary>

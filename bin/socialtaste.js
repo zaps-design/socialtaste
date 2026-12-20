@@ -34,7 +34,7 @@ const HELP = `socialtaste ${VERSION}: install the SocialTaste carousel skill int
 
 Usage
   npx socialtaste init [--ai <agent>[,<agent>...]|all] [--global] [--deps] [--dry-run]
-  npx socialtaste uninstall [--ai <agent>|all] [--global]
+  npx socialtaste uninstall [--ai <agent>|all] [--global] [--dry-run]
   npx socialtaste agents          list supported agents and their skill folders
 
 Options
@@ -51,7 +51,10 @@ function parse(argv) {
   const a = { cmd: argv[0], ai: null, global: false, deps: false, dry: false };
   for (let i = 1; i < argv.length; i++) {
     const t = argv[i];
-    if (t === '--ai') a.ai = argv[++i];
+    if (t === '--ai') {
+      a.ai = argv[++i];
+      if (!a.ai || a.ai.startsWith('-')) { console.error('--ai needs a value, for example --ai claude,codex or --ai all'); process.exit(2); }
+    }
     else if (t.startsWith('--ai=')) a.ai = t.slice(5);
     else if (t === '--global' || t === '-g') a.global = true;
     else if (t === '--deps') a.deps = true;
@@ -104,7 +107,9 @@ function uninstall(a) {
   const keys = a.ai ? pick(a, base) : Object.keys(TARGETS);
   for (const k of keys) {
     const dest = join(base, TARGETS[k][0], 'socialtaste');
-    if (existsSync(dest)) { rmSync(dest, { recursive: true, force: true }); console.log(`removed ${dest}`); }
+    if (!existsSync(dest)) continue;
+    if (!a.dry) rmSync(dest, { recursive: true, force: true });
+    console.log(`${a.dry ? '[dry-run] would remove' : 'removed'} ${dest}`);
   }
 }
 

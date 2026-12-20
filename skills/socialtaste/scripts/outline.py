@@ -56,7 +56,9 @@ def trace(img, box, n=96):
     sm = img.resize((max(1, round(w * s)), max(1, round(h * s))), Image.LANCZOS)
     sw, sh = sm.size
     a = lab(np.asarray(sm.filter(ImageFilter.GaussianBlur(1.6)), float) / 255) * np.array([0.5, 1.4, 1.4])
-    x0, y0, x1, y1 = (round(v / 100 * d) for v, d in zip(box, (sw, sh, sw, sh)))
+    x0, y0, x1, y1 = (round(min(100, max(0, v)) / 100 * d) for v, d in zip(box, (sw, sh, sw, sh)))
+    if x1 - x0 < 8 or y1 - y0 < 8:
+        raise SystemExit("--box is empty or too small; give X0 Y0 X1 Y1 in percent, X0 < X1 and Y0 < Y1")
     yy, xx = np.mgrid[0:sh, 0:sw]
     cx, cy, rx, ry = (x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2, (y1 - y0) / 2
     core = ((xx - cx) / (rx * .45)) ** 2 + ((yy - cy) / (ry * .45)) ** 2 <= 1
@@ -67,6 +69,8 @@ def trace(img, box, n=96):
     bg_seed = ring | edge
     fg = core.copy()
     for it in range(3):
+        if fg.sum() < 5:
+            raise SystemExit("nothing traced inside the box; check --box, or use --rough")
         cf = kmeans(a[fg], 5, seed=it)
         cb = kmeans(a[bg_seed if it == 0 else (bg_seed | (inbox & ~fg))], 6, seed=it)
         fg = inbox & (nearest(a, cf) < nearest(a, cb))

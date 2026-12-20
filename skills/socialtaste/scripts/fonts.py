@@ -9,7 +9,7 @@ search  lists families matching the words (name, designer or classification) wit
         is often the font nobody else in the feed is using.
 get     downloads the family's font files and its licence (OFL, Apache or UFL) from
         github.com/google/fonts into <folder>/<slug>/ and prints a ready @font-face rule and the
-        "kit" entry for brief.json.
+        "kit" entry for brief.json (path relative to --brief, default work/brief.json).
 
 Metadata is cached in ~/.cache/socialtaste/. Needs network access; standard library only.
 """
@@ -107,13 +107,15 @@ def get(a):
     for name in files:
         print(f"  {name}")
     upright = [n for n in files if "Italic" not in n] or files
+    upright.sort(key=lambda n: ("[" not in n and "-Regular." not in n, n))
     axes = {x["tag"]: x for x in fam.get("axes") or []}
     weight = f"{axes['wght']['min']:g} {axes['wght']['max']:g}" if "wght" in axes else "400"
     print("\n@font-face rule (path relative to the slide HTML; adjust):")
     print(f"  @font-face {{ font-family: '{fam['family']}'; src: url('{slug}/{upright[0]}'); "
           f"font-weight: {weight}; font-style: normal; }}")
     print("\nbrief.json kit entry:")
-    print(f'  {{"family": "{fam["family"]}", "file": "{dest.as_posix()}/{upright[0]}"}}')
+    rel = Path(os.path.relpath(dest / upright[0], Path(a.brief).resolve().parent)).as_posix()
+    print(f'  {{"family": "{fam["family"]}", "file": "{rel}"}}')
 
 
 def main():
@@ -127,6 +129,7 @@ def main():
     g = sub.add_parser("get")
     g.add_argument("family")
     g.add_argument("--dir", default="fonts")
+    g.add_argument("--brief", default="work/brief.json", help="kit path is printed relative to this file")
     a = ap.parse_args()
     search(a) if a.cmd == "search" else get(a)
 

@@ -19,6 +19,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 def hex_rgb(h):
     h = h.lstrip("#")
+    if len(h) == 3:
+        h = "".join(c * 2 for c in h)
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
@@ -115,6 +117,9 @@ def main():
         if k not in b["kit"]:
             continue
         fp = (bp.parent / b["kit"][k]["file"]).resolve()
+        if not fp.exists():
+            print(f"  {k}: {b['kit'][k]['family']}  [MISSING FILE {fp}; paths are relative to the brief]")
+            continue
         try:
             axes = ImageFont.truetype(str(fp), 40).get_variation_axes()
             ax = ", ".join(f"{(x['name'].decode() if isinstance(x['name'], bytes) else x['name'])} {x['minimum']}-{x['maximum']}" for x in axes)
@@ -134,7 +139,7 @@ def main():
         w, h = img.size
         L, B, C, spread = lab_stats(img)
         stats.append((fp.name, L, B))
-        prev = img.copy()
+        prev = img.convert("RGB")
         prev.thumbnail((900, 900))
         prev.save(out / (fp.stem + ".jpg"), quality=85)
         grid_preview(prev, out / (fp.stem + "-grid.jpg"))

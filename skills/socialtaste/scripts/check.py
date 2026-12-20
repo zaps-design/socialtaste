@@ -568,7 +568,7 @@ def classify_images(data, base_dir, logo, photos):
     return logos, used_photos, photo_rects, other
 
 
-def check_logo(data, logos, logo, min_w, min_h):
+def check_logo(data, logos, logo, min_w, min_h, min_long=0):
     problems, boxes = [], []
     iw, ih = logo.size
     want = iw / ih
@@ -589,6 +589,8 @@ def check_logo(data, logos, logo, min_w, min_h):
             issues.append(f"aspect {ratio:.3f}, original {want:.3f} ({(ratio / want - 1) * 100:+.1f}%)")
         if w + 0.5 < min_w or h + 0.5 < min_h:
             issues.append(f"painted {w:.0f}x{h:.0f}px, minimum {min_w}x{min_h}")
+        if max(w, h) + 0.5 < min_long:
+            issues.append(f"painted {w:.0f}x{h:.0f}px, minimum {min_long}px on the long side")
         if c["opacity"] < 0.99:
             issues.append(f"opacity {c['opacity']:.2f}")
         if c["effects"]:
@@ -614,6 +616,8 @@ def check_logo(data, logos, logo, min_w, min_h):
 
 def check_palette(data, kit, logo_idx_all, image_idx_all, png, excluded_rects):
     problems, advisory = [], []
+    if not kit:
+        return problems, ["no kit palette in the brief; colours not checked"]
     for t in data["texts"]:
         if t.get("hidden") or t["opacity"] < 0.05:
             continue
@@ -761,12 +765,15 @@ def main():
         W, H = (int(v) for v in str(brief["size"]).lower().split("x"))
         COUNTER_ZONE = (W - 180, 0, W, 120)
     expected = brief["slides"]
-    kit = [hex_rgb(h) for h in brief["kit"]["palette"]]
-    families = [brief["kit"][k]["family"] for k in ("heading", "body") if k in brief["kit"]]
-    logo = Asset(bdir / brief["kit"]["logo"]) if brief["kit"].get("logo") else None
+    kit_d = brief.get("kit") or {}
+    kit = [hex_rgb(h) for h in kit_d.get("palette") or []]
+    families = [kit_d[k]["family"] for k in ("heading", "body") if k in kit_d]
+    logo = Asset(bdir / kit_d["logo"]) if kit_d.get("logo") else None
     photos = [Asset(bdir / p) for p in brief.get("photos", [])]
     m = re.search(r"at least (\d+)\s*px wide and (\d+)\s*px high", brief.get("requirements", ""))
-    min_w, min_h = (int(m.group(1)), int(m.group(2))) if m else (96, 48)
+    m1 = re.search(r"at least (\d+)\s*px", brief.get("requirements", ""))
+    min_w, min_h = (int(m.group(1)), int(m.group(2))) if m else ((0, 0) if m1 else (96, 48))
+    min_long = int(m1.group(1)) if m1 and not m else 0
 
     deck = Path(a.deck).resolve()
     if a.slides:
@@ -845,7 +852,7 @@ def main():
             res["hard"]["copy"] = check_copy(data, exp, [c for c in logos if c["kind"] == "svg"])
             used_photos |= used
             if logo is not None:
-                res["hard"]["logo"], logo_boxes = check_logo(data, logos, logo, min_w, min_h)
+                res["hard"]["logo"], logo_boxes = check_logo(data, logos, logo, min_w, min_h, min_long)
             else:
                 res["hard"]["logo"], logo_boxes = [], []
             all_idx_imgs = data["imgAllIdx"]
