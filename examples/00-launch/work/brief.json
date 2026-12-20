@@ -1,0 +1,17 @@
+{"brand": "SocialTaste by Zaps",
+ "assignment": "Launch carousel for SocialTaste, an agent skill that designs social media carousels without any image model (no Nano Banana, no Midjourney, no API key). It runs on the coding agent people already pay for (Claude Code, Codex, Gemini CLI) and renders real type and shapes in a browser.",
+ "requirements": "Exact copy per slide. Kit colours only. No photos. Fonts chosen by designer.",
+ "size": "1080x1350",
+ "kit": {"palette": ["#0E1116", "#F4F1EA", "#FF5A1F", "#2F6BFF"],
+         "heading": {"family": "Bricolage Grotesque", "file": "../out/fonts/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf"},
+         "body": {"family": "Martian Mono", "file": "../out/fonts/martianmono/MartianMono[wdth,wght].ttf"},
+         "logo": "../input/logo.svg"},
+ "photos": [],
+ "slides": [
+  ["No image model.", "Still a carousel worth stopping for."],
+  ["No Nano Banana. No Midjourney. No API key.", "Just the agent you already pay for."],
+  ["One sentence in.", "Copy, colours, fonts and layout out."],
+  ["Your words stay exact.", "Every slide is checked in a real browser."],
+  ["Editable HTML, PNG and PDF.", "Change a word, rebuild in seconds."],
+  ["SocialTaste by Zaps", "npx skills add turnip-agentic/socialtaste"]
+ ]}

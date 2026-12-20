@@ -2,7 +2,7 @@
   "name": "socialtaste",
   "displayName": "SocialTaste",
   "version": "1.0.0",
-  "description": "On-brand Instagram and LinkedIn carousels from one sentence or a full brand kit",
+  "description": "On-brand carousels from your coding agent, no image model needed",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Make an Instagram carousel announcing our Sunday opening hours",

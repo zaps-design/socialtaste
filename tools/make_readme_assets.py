@@ -3,8 +3,8 @@
 
     python3 tools/make_readme_assets.py
 
-Writes assets/readme/<example>.jpg (every slide in order, wrapping after 5) and
-assets/readme/hero.jpg (a wall of covers). Run after tools/run_examples.sh.
+Writes assets/readme/<example>.jpg: every slide in order, one row for up to six slides, two rows
+for more. Run after tools/run_examples.sh.
 """
 import glob
 import os
@@ -52,31 +52,11 @@ def strip(files, path):
     canvas.save(path, quality=86, optimize=True)
 
 
-def hero(covers, path, cols=8):
-    tw = 300
-    tiles = []
-    for f in covers:
-        im = Image.open(f).convert("RGB")
-        th = round(im.height * tw / im.width)
-        tiles.append(rounded(im.resize((tw, th), Image.LANCZOS), 14))
-    rows = [tiles[i:i + cols] for i in range(0, len(tiles), cols)]
-    rh = [max(t.height for t in r) for r in rows]
-    canvas = Image.new("RGB", (cols * tw + (cols + 1) * 20, sum(rh) + (len(rows) + 1) * 20), (14, 17, 22))
-    y = 20
-    for r, h in zip(rows, rh):
-        x = 20 + (cols - len(r)) * (tw + 20) // 2
-        for t in r:
-            canvas.paste(t, (x, y + (h - t.height) // 2), t)
-            x += tw + 20
-        y += h + 20
-    canvas.save(path, quality=88, optimize=True)
-
 
 def main():
     os.makedirs(OUT, exist_ok=True)
     dirs = sorted(glob.glob(os.path.join(ROOT, "examples", "[0-9]*"))) + \
         sorted(glob.glob(os.path.join(ROOT, "examples", "kits", "*")))
-    covers = []
     for d in dirs:
         fs = slides(d)
         if not fs:
@@ -84,10 +64,7 @@ def main():
             continue
         name = os.path.basename(d)
         strip(fs, os.path.join(OUT, f"{name}.jpg"))
-        covers.append(fs[0])
         print(f"{name}: {len(fs)} slides")
-    hero(covers, os.path.join(OUT, "hero.jpg"))
-    print(f"hero: {len(covers)} covers")
 
 
 if __name__ == "__main__":

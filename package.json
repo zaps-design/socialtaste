@@ -1,7 +1,7 @@
 {
   "name": "socialtaste",
   "version": "1.0.0",
-  "description": "Agent skill that designs scroll-stopping, on-brand Instagram and LinkedIn carousels as editable HTML, renders PNG and PDF, and checks copy, colours, logo and clipping.",
+  "description": "On-brand Instagram and LinkedIn carousels from your coding agent, with no image model and no API key. Editable HTML, PNG and PDF, checked for exact copy, brand colours, logo and clipping.",
   "type": "module",
   "bin": { "socialtaste": "bin/socialtaste.js" },
   "files": ["bin/", "skills/", "LICENSE", "README.md"],
