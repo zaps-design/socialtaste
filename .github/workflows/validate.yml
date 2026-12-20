@@ -28,3 +28,4 @@ jobs:
           pip install -r skills/socialtaste/requirements.txt
           python -m playwright install --with-deps chromium
           for b in examples/kits/*; do python skills/socialtaste/scripts/check.py "$b/input/brief.json" "$b/out" | tail -1; done
+          for b in examples/[0-9]*; do python skills/socialtaste/scripts/check.py "$b/work/brief.json" "$b/out" | tail -1; done

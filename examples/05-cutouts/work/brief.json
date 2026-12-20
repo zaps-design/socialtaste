@@ -1,0 +1,49 @@
+{
+ "brand": "Prickle & Pot, a plant shop in Bristol",
+ "assignment": "Instagram carousel: low-maintenance plants that forgive neglect, ending with a starter trio offer.",
+ "requirements": "Cut the plants out of their photos so they sit on the brand colours instead of the original backgrounds.",
+ "size": "1080x1350",
+ "kit": {
+  "palette": [
+   "#23402F",
+   "#F3EFE6",
+   "#E07A5F",
+   "#9CBFA7"
+  ],
+  "heading": {
+   "family": "DM Serif Display",
+   "file": "../input/fonts/dmserifdisplay/DMSerifDisplay-Regular.ttf"
+  },
+  "body": {
+   "family": "Karla",
+   "file": "../input/fonts/karla/Karla[wght].ttf"
+  },
+  "logo": "../input/logo.svg"
+ },
+ "photos": [
+  "../input/photos/echeveria.jpg",
+  "../input/photos/haworthia.jpg",
+  "../input/photos/jade.jpg"
+ ],
+ "slides": [
+  [
+   "Plants that forgive you"
+  ],
+  [
+   "Forgot to water for three weeks?",
+   "Echeveria: fine."
+  ],
+  [
+   "North-facing flat?",
+   "Haworthia: fine."
+  ],
+  [
+   "Away all summer?",
+   "Jade plant: honestly, thriving."
+  ],
+  [
+   "Starter trio £24",
+   "Free delivery in Bristol this week"
+  ]
+ ]
+}

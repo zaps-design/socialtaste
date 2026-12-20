@@ -139,6 +139,14 @@ All brands in the examples are invented. Photos are public domain (CC0) from Wik
 
 **What it did:** turned the one photo into an evening at the hut, from sunset to lights-out. An orange pin marks the same spot on the ridge on every slide. Slide 2 crops in for the altitude, slide 3 puts the peak in a four-pane hut window, slide 4 splits the summit into dusk and night for "Dinner at six. Lights out at nine.", and slide 5 is the same view at full night with only the hut's glow left. [Folder](examples/04-one-photo-swipe)
 
+### 5. Cut the subjects out
+
+> Instagram carousel for Prickle & Pot, a plant shop in Bristol. Cut the plants out of their photos so they sit on our colours instead of the original backgrounds. *(logo, four colours, two fonts, three photos, five slides of exact copy)*
+
+<img src="assets/readme/05-cutouts.jpg" alt="Prickle and Pot carousel">
+
+**What it did:** cut each real plant out of its photo with a soft mask that follows the leaves, potted it in the coral pot from the logo, and wrote the deadpan answer on a plant tag stuck in the soil: *Echeveria: fine.* The cover splits its line so "forgive you" is on the first tag, the jade is too big for its frame and spills off the edges for "honestly, thriving.", and the last slide hangs £24 on a coral price tag in the middle of the trio. [Folder](examples/05-cutouts)
+
 ### 6. Keep every photo whole
 
 > Instagram carousel for Third Pour, our coffee bar, in 3:4 (1080x1440). Keep every photo whole: no cutouts and no shapes cut into the photos. It should feel like a quiet photo essay. *(logo, three colours, two fonts, three photos, five slides of exact copy)*
@@ -170,6 +178,14 @@ All brands in the examples are invented. Photos are public domain (CC0) from Wik
 <p align="center"><img src="examples/09-single-post/out/slide-1.png" width="420" alt="Fogline Run Club post"></p>
 
 **What it did:** cut the summit out of the photo so the mountain rises in front of a giant "7am", then let the fog fade into a pale panel with the meeting point. It wrote the four lines of copy itself and picked Big Shoulders and Space Grotesk from the font library. [Folder](examples/09-single-post)
+
+### 10. A ten-slide guide
+
+> Ten-slide Instagram carousel for Spoke & Chain, our community bike workshop. *(logo, four colours, two fonts, three photos, ten slides of exact copy)*
+
+<img src="assets/readme/10-long-carousel.jpg" alt="Spoke and Chain carousel">
+
+**What it did:** walked around one bike. Each step is a round close-up of that part, shaped like the wheel in the logo, and a yellow chain runs through every close-up and across every slide edge, so swiping feels like following the chain until it ends at the big logo on the last slide. The circles swap between top and bottom and change size so seven similar steps never look the same, and *Lights* flips to yellow to break the run of navy. [Folder](examples/10-long-carousel)
 
 ## Full brand kits from the blind test
 
@@ -271,6 +287,9 @@ agy plugin install https://github.com/turnip-agentic/socialtaste
 ```bash
 gemini extensions install https://github.com/turnip-agentic/socialtaste
 ```
+
+While the repo is private, Gemini CLI's installer cannot clone it; use
+`npx github:turnip-agentic/socialtaste init --ai gemini` instead.
 
 ### GitHub CLI
 
@@ -434,8 +453,8 @@ The examples here were made with Claude Opus 5.5 in Claude Code. The skill is pl
 Python scripts, so any capable agent that can run a shell and look at images can use it.
 
 **How long does a carousel take?**
-The examples took about five to fifteen minutes each, unattended, including the checks and critic
-pass.
+The examples took between three and twenty minutes each, unattended, including the checks and
+critic pass. Cutouts and long decks take longest.
 
 **Instagram or LinkedIn?**
 Both. Use 4:5 or 3:4 for Instagram and 1:1 or 4:5 for LinkedIn; ask for the PDF for a LinkedIn
