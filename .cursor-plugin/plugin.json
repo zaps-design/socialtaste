@@ -4,8 +4,8 @@
   "description": "On-brand Instagram and LinkedIn carousels from your coding agent, with no image model and no API key. Editable HTML, PNG and PDF, checked for exact copy, brand colours, logo and clipping.",
   "version": "1.0.0",
   "author": {"name": "Zaps", "url": "https://zaps.design"},
-  "homepage": "https://github.com/turnip-agentic/socialtaste",
-  "repository": "https://github.com/turnip-agentic/socialtaste",
+  "homepage": "https://github.com/zaps-design/socialtaste",
+  "repository": "https://github.com/zaps-design/socialtaste",
   "license": "MIT",
   "keywords": ["carousel", "instagram", "linkedin", "social-media", "design"],
   "skills": "./skills/"

@@ -8,4 +8,4 @@ Copy, exactly:
 3. "One sentence in." / "Copy, colours, fonts and layout out."
 4. "Your words stay exact." / "Every slide is checked in a real browser."
 5. "Editable HTML, PNG and PDF." / "Change a word, rebuild in seconds."
-6. "SocialTaste by Zaps" / "npx skills add turnip-agentic/socialtaste"
+6. "SocialTaste by Zaps" / "npx skills add zaps-design/socialtaste"

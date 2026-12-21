@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "On-brand Instagram and LinkedIn carousels from your coding agent, with no image model and no API key. Editable HTML, PNG and PDF, checked for exact copy, brand colours, logo and clipping.",
   "author": {"name": "Zaps", "url": "https://zaps.design"},
-  "homepage": "https://github.com/turnip-agentic/socialtaste",
-  "repository": "https://github.com/turnip-agentic/socialtaste",
+  "homepage": "https://github.com/zaps-design/socialtaste",
+  "repository": "https://github.com/zaps-design/socialtaste",
   "license": "MIT",
   "keywords": ["carousel", "instagram", "linkedin", "social-media", "design"],
   "skills": "./skills/",
@@ -19,8 +19,8 @@
       "Make an Instagram carousel announcing our Sunday opening hours.",
       "Turn this blog post into a LinkedIn carousel with our brand colours."
     ],
-    "websiteURL": "https://github.com/turnip-agentic/socialtaste",
-    "supportURL": "https://github.com/turnip-agentic/socialtaste/issues",
+    "websiteURL": "https://github.com/zaps-design/socialtaste",
+    "supportURL": "https://github.com/zaps-design/socialtaste/issues",
     "brandColor": "#FF5A1F",
     "composerIcon": "./assets/icon.svg"
   }

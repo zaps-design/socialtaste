@@ -35,31 +35,31 @@ no Nano Banana or Midjourney, and no extra API key: slides are real type, shapes
 **Claude Code**
 
 ```
-/plugin marketplace add turnip-agentic/socialtaste
+/plugin marketplace add zaps-design/socialtaste
 /plugin install socialtaste@socialtaste
 ```
 
 **Codex**
 
 ```bash
-codex plugin marketplace add turnip-agentic/socialtaste
+codex plugin marketplace add zaps-design/socialtaste
 codex plugin add socialtaste@socialtaste
 ```
 
 **Other agents** (Cursor, OpenCode, Gemini CLI and more) with the [`skills` CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add turnip-agentic/socialtaste
+npx skills add zaps-design/socialtaste
 ```
 
 <details>
 <summary>Antigravity, Gemini CLI, GitHub CLI, 16 agents in one command, manual</summary>
 
 ```bash
-agy plugin install https://github.com/turnip-agentic/socialtaste          # Antigravity
-gemini extensions install https://github.com/turnip-agentic/socialtaste   # Gemini CLI (public repos only)
-gh skill install turnip-agentic/socialtaste skills/socialtaste            # GitHub CLI
-npx github:turnip-agentic/socialtaste init --ai claude,codex,cursor       # any of 16 agents; --ai all, --global
+agy plugin install https://github.com/zaps-design/socialtaste          # Antigravity
+gemini extensions install https://github.com/zaps-design/socialtaste   # Gemini CLI (public repos only)
+gh skill install zaps-design/socialtaste skills/socialtaste            # GitHub CLI
+npx github:zaps-design/socialtaste init --ai claude,codex,cursor       # any of 16 agents; --ai all, --global
 ```
 
 Manual: copy `skills/socialtaste/` into your agent's skills folder, for example `~/.claude/skills/`.
