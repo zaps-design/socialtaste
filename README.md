@@ -220,7 +220,6 @@ counts only when it picks the same deck both times.
 | SocialTaste wins | GPT (gpt-6.3-astra) | Gemini (Neon) | Both judges |
 |---|---|---|---|
 | vs [Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill) | 6 of 6 | 6 of 6 | 6 of 6 |
-| vs the previous, rule-based version | 5 of 6, 1 tie | 3 of 6 | 3 of 6, none lost |
 
 The full-kit decks above are shown exactly as judged.
 
