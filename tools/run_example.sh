@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Regenerate one README example: a clean temp project with only the skill installed, the example's
 # input/ files and its request.md as the prompt, run headless in Claude Code. Writes
-# examples/<id>/out/ (deliverables) and examples/<id>/run.log (heartbeat).
+# examples/<id>/out/ (deliverables) and examples/<id>/run.log (heartbeat). The agent runs with permission
+# prompts off, so only run requests you trust. The old out/ is replaced only when the run made slides.
 #
 #   tools/run_example.sh examples/04-one-photo-swipe
 #
@@ -37,6 +38,7 @@ while kill -0 $PID 2>/dev/null; do
   sleep 30
 done
 wait $PID 2>/dev/null || true
+[ -f "$RUN/out/slide-1.png" ] || { echo "no slides were made; $EX is unchanged, logs are in $RUN" >&2; exit 1; }
 rm -rf "$EX/out" "$EX/work"
 [ -d "$RUN/out" ] && rsync -a "$RUN/out/" "$EX/out/"
 [ -f "$RUN/work/brief.json" ] && mkdir -p "$EX/work" && cp "$RUN/work/brief.json" "$EX/work/brief.json"

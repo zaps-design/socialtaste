@@ -43,3 +43,26 @@ jobs:
           python -m playwright install --with-deps chromium
           for b in examples/kits/*; do python skills/socialtaste/scripts/check.py "$b/input/brief.json" "$b/out" | tail -1; done
           for b in examples/[0-9]*; do python skills/socialtaste/scripts/check.py "$b/work/brief.json" "$b/out" | tail -1; done
+  scripts:
+    strategy:
+      fail-fast: false
+      matrix: { os: [macos-latest, windows-latest] }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: node bin/socialtaste.js init --ai all --global
+      - run: pip install -r skills/socialtaste/requirements.txt && python -m playwright install chromium
+      - name: Render and check a deck
+        run: |
+          python skills/socialtaste/scripts/render.py examples/kits/null-pointer/out
+          python skills/socialtaste/scripts/check.py examples/kits/null-pointer/input/brief.json examples/kits/null-pointer/out
+      - name: Fit measures the font it is given
+        run: |
+          a=$(python skills/socialtaste/scripts/fit.py --font "examples/00-launch/out/fonts/martianmono/MartianMono[wdth,wght].ttf" --text "Wiiii WWWW" --width 900 --sizes 96:96:1)
+          b=$(python skills/socialtaste/scripts/fit.py --font "examples/00-launch/out/fonts/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf" --text "Wiiii WWWW" --width 900 --sizes 96:96:1)
+          echo "$a"; echo "$b"; [ "$a" != "$b" ]

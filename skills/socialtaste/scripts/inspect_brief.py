@@ -70,7 +70,7 @@ def main():
     ap.add_argument("--out", default="work/previews")
     a = ap.parse_args()
     bp = Path(a.brief).resolve()
-    b = json.loads(bp.read_text())
+    b = json.loads(bp.read_text(encoding="utf-8"))
     b.setdefault("kit", {})
     kit = b["kit"].get("palette", [])
 

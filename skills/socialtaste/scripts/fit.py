@@ -12,6 +12,7 @@ is split across lines, or the last line is a short widow. The summary gives the 
 size for each line count: pick the cadence you want, then use that size.
 """
 import argparse
+import base64
 import html
 import json
 from pathlib import Path
@@ -64,7 +65,8 @@ def main():
             idx += 1
         blocks.append('<span style="display:block">' + " ".join(spans) + "</span>")
     inner = "".join(blocks)
-    font = Path(a.font).resolve().as_uri()
+    # set_content pages cannot read file:// fonts, so the font travels inside the page
+    font = "data:font/ttf;base64," + base64.b64encode(Path(a.font).read_bytes()).decode("ascii")
     cands = "".join(f'<div class="cand" data-size="{s}" style="font-size:{s}px">{inner}</div>'
                     for s in range(lo, hi + 1, step))
     page = f"""<!doctype html><meta charset="utf-8"><style>
@@ -88,7 +90,7 @@ body {{ margin: 0; }}
         br = pw.chromium.launch()
         pg = br.new_page(viewport={"width": int(a.width) + 400, "height": 1000})
         pg.set_content(page)
-        pg.evaluate("document.fonts.ready.then(() => 1)")
+        pg.evaluate("Promise.all([...document.fonts].map(f => f.load())).then(() => 1)")
         pg.wait_for_timeout(100)
         res = pg.evaluate(JS)
         br.close()
@@ -119,7 +121,7 @@ body {{ margin: 0; }}
         s, t, h = best[n]
         print(f"  {n} lines: {s}px (block height {h:.0f})  {t}")
     if a.json:
-        Path(a.json).write_text(json.dumps(res, indent=2))
+        Path(a.json).write_text(json.dumps(res, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

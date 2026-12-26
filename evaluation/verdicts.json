@@ -1,0 +1,172 @@
+{
+ "comparison": "SocialTaste vs Guizang Social Card Skill",
+ "guizang_commit": "64d02d435fb092d3b403455a875e842fc8f29b8b",
+ "both_made_with": {
+  "agent": "Claude Code",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "runs_per_brief": 1
+ },
+ "judges": {
+  "gpt": "gpt-6.3-astra",
+  "gemini": "Gemini Neon (High)"
+ },
+ "briefs": {
+  "ember-bun": {
+   "gpt": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 makes the fire concept work across all five slides while giving prices and timing the visual prominence the brief demands."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 turns Fire Week into a distinctive, scroll-stopping visual concept while keeping the essential offer, prices and hours legible at phone width."
+    }
+   },
+   "gemini": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 delivers an unmistakable, scroll-stopping Fire Week campaign with instant-read prices, real scale breaks, and purposeful food crops, whereas Deck 2 falls back on a flat, brand-swappable card template with filler photography and buried key info."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 delivers a scroll-stopping, brief-specific visual system with strong carousel pacing and instant hierarchy for prices and hours, whereas Deck 1 relies on repetitive, brand-agnostic split-card templates."
+    }
+   }
+  },
+  "hollow-oak": {
+   "gpt": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 turns the wait for warmth into a distinctive visual story that connects Pepper’s eyes, the counted nights, the cold kennels and the fundraising target, outweighing Deck 2’s advantage in long-form readability."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 turns the waiting, the cold and the fundraising target into a coherent visual story that commands attention at phone width while keeping the appeal compassionate."
+    }
+   },
+   "gemini": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 earns the post through purposeful, brief-specific art direction—tighter emotional photo crops, recurring 41-night tally marks, a freezing-to-warm colour arc, and decisive typographic scale—whereas Deck 2 plays it safe with a generic template despite its superior long-form reading comfort on slide 2."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 delivers an unmistakable, scroll-stopping campaign built specifically for this winter heating appeal—anchored by 41 tally marks, dramatic scale breaks, and a cold-to-warm palette arc—whereas Deck 1 reads like a polite, brand-swappable editorial template despite its more comfortable long-form typography on Slide 2."
+    }
+   }
+  },
+  "linnet": {
+   "gpt": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 turns the Cloud Balm name into a visual concept through the milk-bath imagery, airy typography and dramatic shifts in scale, while Deck 2 could accommodate an unrelated lifestyle launch with few changes."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 makes Cloud Balm memorable through the interplay of milky photography, expressive typography and deliberate shifts in scale, while Deck 1’s polished layouts feel interchangeable with other lifestyle campaigns."
+    }
+   },
+   "gemini": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 actually feels art-directed for a calm, premium skincare launch—using a panoramic milk-bath opener, an apothecary-style typographic scale break on the ingredients slide, and disciplined cropping—whereas Deck 2 looks like a generic photo-top template undermined by clashing red-dress crops and flat typography."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "decisive",
+     "reason": "Deck 2 actually art-directs the photography, carousel swipe continuity, and typographic scale to look like a real minimal skincare launch, whereas Deck 1 drops clashing unedited crops into a repetitive, flat template with tiny phone-unfriendly body text."
+    }
+   }
+  },
+  "null-pointer": {
+   "gpt": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 earns the post because its recurring pointer concept gives Null Pointer Social a distinctive identity while making the edition number and RSVP instruction the carousel’s strongest visual moments."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 turns Null Pointer into a memorable visual idea that carries the entire carousel, while its striking cover and unmistakable RSVP close outweigh the modest readability trade-offs."
+    }
+   },
+   "gemini": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 turns the brand name into a cohesive, swipe-connected linked-list visual system with far stronger cover and RSVP punch, whereas Deck 2 relies on a generic stacked-band layout that could belong to any event."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 delivers a clever, scroll-stopping visual concept built specifically for Null Pointer Social—a cross-slide linked list terminating in a null pointer—with far stronger visual rhythm, whereas Deck 1 reads as a clean but interchangeable horizontal-band template."
+    }
+   }
+  },
+  "sixpence": {
+   "gpt": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 turns the accumulation of money into a memorable swipe-by-swipe concept that gives Sixpence a stronger visual identity while keeping the advice readable."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 turns the idea of accumulating money into a memorable visual progression, giving Sixpence a stronger identity and a more compelling reason to keep swiping."
+    }
+   },
+   "gemini": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "slight",
+     "reason": "Deck 1 narrowly wins because its compounding coin-stack swipe concept and cohesive duotone cover look unmistakably art-directed for Sixpence and stop a scroll, whereas Deck 2's superior phone legibility and pacing rest on a brand-agnostic editorial template undermined by a colour-clashing cover photo."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Despite Deck 1's superior colour-field rhythm and stronger closing CTA banner, Deck 2 wins because its escalating, cross-seam coin stacks and duotoned cover deliver an unmistakably bespoke, scroll-stopping Sixpence concept that could never be swapped onto an unrelated brand."
+    }
+   }
+  },
+  "tallyform": {
+   "gpt": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 1 turns Tallyform’s visual identity and invoice-matching mechanics into a distinctive recurring concept while giving the beta result enough prominence to stop a scroll."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "clear",
+     "reason": "Deck 2 turns Tallyform's identity and matching mechanics into a memorable, scroll-stopping concept while keeping the beta result and supporting evidence readable together."
+    }
+   },
+   "gemini": {
+    "socialtaste_shown_first": {
+     "pick": "socialtaste",
+     "margin": "decisive",
+     "reason": "Deck 1 translates Tallyform's tally mark and three-way invoice matching into an unmistakable, functional visual system with bold full-bleed rhythm, whereas Deck 2 relies on interchangeable rounded-card templates and filler stock photos that could belong to any SaaS brand."
+    },
+    "guizang_shown_first": {
+     "pick": "socialtaste",
+     "margin": "decisive",
+     "reason": "Deck 2 delivers a bespoke, scroll-stopping brand system anchored in Tallyform's own tally-mark motif and product-specific diagrams with dynamic dark-to-light-to-teal rhythm, whereas Deck 1 relies on safe, interchangeable B2B template cards."
+    }
+   }
+  }
+ }
+}

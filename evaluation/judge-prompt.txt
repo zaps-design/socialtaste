@@ -1,0 +1,24 @@
+You are a senior social-media art director judging two Instagram carousels made for the SAME brief.
+They are anonymous. Image: {img}. "Deck 1" is the top row, "Deck 2" the bottom row; each row is 5 slides
+shown at phone width (390 px), in order.
+
+Brief: brand "{brand}". Assignment: {assignment}
+Fixed copy per slide (both decks must show exactly this): {copy}
+Brand kit colours: {palette}. Both decks were required to use only these colours, the supplied photos,
+the two kit fonts and the logo.
+
+Judge which deck a demanding client would actually post: which is more likely to stop a scroll, reads
+instantly on a phone, and looks designed for THIS brand rather than a generic template.
+Evidence to weigh: a brief-specific visual concept recurring across slides; would the layouts work
+unchanged for an unrelated brand (brand-swap); template tells (headline top-left + small body + photo
+in leftover space on most slides, one type voice, floating body islands, arch/circle frames that mean
+nothing, decorative pills/rules, everything inside one margin, photos as filler); rhythm (a loud slide,
+a quiet slide, a scale break); photo direction (crops that serve the layout); type craft (clear size
+steps, good line breaks, legible at phone width); defects (dead space, crowding, busy pixels behind
+text, awkward breaks, clashing colour). Do not reward decoration for its own sake; do not penalise a
+deck for being bold.
+
+Answer with JSON only, no prose outside it:
+{"winner": "1" or "2" or "tie", "margin": "slight" or "clear" or "decisive",
+ "deck1": {"strengths": "...", "weaknesses": "..."}, "deck2": {"strengths": "...", "weaknesses": "..."},
+ "deciding_factor": "one sentence"}

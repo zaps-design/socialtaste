@@ -29,6 +29,9 @@ and checks copy, colours, logo and clipping before handing it over.
 
 It runs entirely on the agent subscription you already have. There is no image-generation model,
 no Nano Banana or Midjourney, and no extra API key: slides are real type, shapes and your own photos.
+Change a word or swap a photo and the deck rebuilds in seconds.
+
+[Install](#install) · [Examples](#examples) · [Sample PDF](examples/03-linkedin-type-only/out/shipwright-state-of-ci-2026.pdf)
 
 ## Install
 
@@ -57,7 +60,7 @@ npx skills add zaps-design/socialtaste
 
 ```bash
 agy plugin install https://github.com/zaps-design/socialtaste          # Antigravity
-gemini extensions install https://github.com/zaps-design/socialtaste   # Gemini CLI (public repos only)
+gemini extensions install https://github.com/zaps-design/socialtaste   # Gemini CLI
 gh skill install zaps-design/socialtaste skills/socialtaste            # GitHub CLI
 npx github:zaps-design/socialtaste init --ai claude,codex,cursor       # any of 16 agents; --ai all, --global
 ```
@@ -69,11 +72,18 @@ Manual: copy `skills/socialtaste/` into your agent's skills folder, for example 
 **Requirements:** Python 3.9+ and a headless Chromium for rendering and checks:
 
 ```bash
-python3 -m pip install playwright pillow numpy && python3 -m playwright install chromium
+python3 -m pip install playwright pillow numpy
+python3 -m playwright install chromium
 ```
 
-> This repository is private while in review. Installs work for anyone with read access and Git
-> credentials (for example after `gh auth login`).
+On Windows use `python` instead of `python3`. On Linux add `--with-deps` to the second command. If pip
+says the environment is externally managed, install into a virtual environment and tell your agent to use it.
+
+**Try it**
+
+```
+Make a five-slide Instagram carousel for a neighbourhood bakery that now opens on Sundays, 8am to 2pm.
+```
 
 ## What you can ask
 
@@ -194,7 +204,7 @@ Round close-ups of each part, linked by a chain that crosses every slide edge. [
 ### Full brand kits
 
 Six briefs with a logo, palette, two fonts, photos and exact copy, used in the evaluation below.
-Each folder has the `brief.json` and its files. These decks predate `caption.md`.
+Each folder has the `brief.json` and its files.
 
 <img src="assets/readme/tallyform.jpg" alt="Tallyform">
 <img src="assets/readme/null-pointer.jpg" alt="Null Pointer Social">
@@ -217,11 +227,13 @@ Six full-kit briefs, each skill run once with the same model and settings. A jud
 two decks side by side at phone size without knowing which skill made which, in both orders; a vote
 counts only when it picks the same deck both times.
 
-| SocialTaste wins | GPT (gpt-6.3-astra) | Gemini (Neon) | Both judges |
+| SocialTaste wins | GPT (gpt-6.3-astra) | Gemini Neon | Both judges |
 |---|---|---|---|
 | vs [Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill) | 6 of 6 | 6 of 6 | 6 of 6 |
 
-The full-kit decks above are shown exactly as judged.
+The [full brand kit decks](examples/kits) are the ones that were judged. We used the same six briefs while
+building the skill. The judges' [picks and reasons](evaluation/verdicts.json) and their
+[prompt](evaluation/judge-prompt.txt) are in `evaluation/`.
 
 <details>
 <summary>Brief format</summary>
@@ -261,6 +273,7 @@ examples/                        requests, inputs and outputs for every example 
 .codex-plugin/, .agents/         Codex plugin and marketplace
 .cursor-plugin/, .antigravity-plugin/, gemini-extension.json   other agents
 bin/socialtaste.js               npx installer for 16 agents
+evaluation/                      judge prompt, picks and reasons
 tools/                           regenerate the examples and README images
 ```
 

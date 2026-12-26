@@ -119,8 +119,8 @@ def get(a):
     page = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))
     src = d / "SOURCES.md"
     if not src.exists():
-        src.write_text("# Photo sources\n\n| File | Source | Licence |\n|---|---|---|\n")
-    with src.open("a") as f:
+        src.write_text("# Photo sources\n\n| File | Source | Licence |\n|---|---|---|\n", encoding="utf-8")
+    with src.open("a", encoding="utf-8") as f:
         f.write(f"| {name} | [{title[5:]}]({page}) | {lic} |\n")
     print(f"{d / name}  {im.size[0]}x{im.size[1]}  {lic}  (logged in {src})")
 

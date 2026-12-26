@@ -48,8 +48,8 @@ def families():
     f = CACHE / "google-fonts.json"
     if not f.exists() or time.time() - f.stat().st_mtime > 7 * 86400:
         raw = fetch(META_URL).decode("utf-8")
-        f.write_text(raw[raw.index("{"):])
-    return json.loads(f.read_text())["familyMetadataList"]
+        f.write_text(raw[raw.index("{"):], encoding="utf-8")
+    return json.loads(f.read_text(encoding="utf-8"))["familyMetadataList"]
 
 
 def search(a):
@@ -103,6 +103,8 @@ def get(a):
             break
         except urllib.error.HTTPError:
             continue
+    else:
+        print(f"warning: no licence text found for {fam['family']}; add it before sharing the font files")
     print(f"{fam['family']} ({lic.upper()}) -> {dest}/")
     for name in files:
         print(f"  {name}")

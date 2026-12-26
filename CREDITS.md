@@ -36,4 +36,4 @@ Every example photo is from Wikimedia Commons, released under CC0 1.0 (public do
 | `examples/kits/ember-bun/input/photos/ember-bun-2.jpg` | [Dinner_is_served_(Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Dinner_is_served_(Unsplash).jpg) | CC0 1.0 |
 | `examples/kits/sixpence/input/photos/sixpence-1.jpg` | [Well-earned_cash_(Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Well-earned_cash_(Unsplash).jpg) | CC0 1.0 |
 
-Fonts in `examples/*/input/fonts/` are from github.com/google/fonts under the SIL Open Font License 1.1 (each folder keeps its `OFL.txt`). Example logos are original drawings made for these invented brands.
+Fonts bundled in `examples/` are from [Google Fonts](https://github.com/google/fonts) under the SIL Open Font License 1.1, each with its `OFL.txt`. Example logos are original drawings made for these invented brands.

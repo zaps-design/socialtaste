@@ -45,6 +45,9 @@ What you were given is fixed; what is missing is your call:
 - Nothing clipped. Keep text out of the top-right 180 x 120 px (Instagram's counter) and off the
   outer 34 px at the sides. `requirements` overrides anything here.
 
+Run the scripts with a Python that has `requirements.txt` installed: the project's virtual environment
+if there is one (`python` instead of `python3` on Windows).
+
 `scripts/check.py` enforces copy, kit colours, logo, clipping and size. Deliver `out/slide-N.html`
 (self-contained, live text, generated from `work/brief.json` by a build script so copy is never
 retyped), `out/slide-N.png` from `scripts/render.py` (`--width`/`--height` for other sizes, `--pdf`

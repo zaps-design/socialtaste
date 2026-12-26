@@ -38,6 +38,7 @@ import json
 import re
 import sys
 import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -296,7 +297,7 @@ def url_bytes(url, base_dir):
             head, _, data = url.partition(",")
             return base64.b64decode(data) if ";base64" in head else urllib.parse.unquote_to_bytes(data)
         if url.startswith("file:"):
-            p = Path(urllib.parse.unquote(urllib.parse.urlparse(url).path))
+            p = Path(urllib.request.url2pathname(urllib.parse.urlparse(url).path))
         elif re.match(r"^[a-z]+://", url):
             return None
         else:
@@ -758,7 +759,7 @@ def main():
     a = ap.parse_args()
 
     brief_path = Path(a.brief).resolve()
-    brief = json.loads(brief_path.read_text())
+    brief = json.loads(brief_path.read_text(encoding="utf-8"))
     bdir = brief_path.parent
     global W, H, COUNTER_ZONE
     if brief.get("size"):
@@ -906,7 +907,7 @@ def main():
     report["pass"] = report["four_checks_pass_all_slides"] and report["deliverable_pass"]
 
     if a.json:
-        Path(a.json).write_text(json.dumps(report, indent=2, ensure_ascii=False))
+        Path(a.json).write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     for s in report["slides"]:
         flags = " ".join(f"{k}:{'FAIL' if s['hard'].get(k) else 'ok'}" for k in keys + ("deliverable",))
         print(f"slide {s['slide']}  {flags}")

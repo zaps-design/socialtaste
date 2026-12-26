@@ -48,8 +48,8 @@ for ex, items in json.load(open(os.path.join(ROOT, "tools/photos.json"))).items(
         page = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))
         rows.append(f"| `examples/{ex}/input/photos/{name}` | [{title[5:]}]({page}) | {lic} |")
         print(f"{ex}/{name}  {im.size}  {lic}")
-with open(os.path.join(ROOT, "CREDITS.md"), "w") as f:
-    f.write("# Credits\n\nEvery example photo is from Wikimedia Commons, released under CC0 1.0 (public domain"
-            " dedication). Each licence was checked through the Commons API when the file was downloaded."
-            " Photos are resized to 2400 px on the long edge.\n\n| File | Source | Licence |\n|---|---|---|\n")
-    f.write("\n".join(rows) + "\n")
+credits = os.path.join(ROOT, "CREDITS.md")
+old = open(credits, encoding="utf-8").read()
+start, end = old.index("| `examples/04-"), old.index("| `examples/kits/")
+with open(credits, "w", encoding="utf-8") as f:
+    f.write(old[:start] + "\n".join(rows) + "\n" + old[end:])
